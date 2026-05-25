@@ -1,0 +1,31 @@
+# Node / Frontend
+node_modules/
+dist/
+.next/
+.nuxt/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment Variables (Sekretet)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# Sistemi Operativ (Mac/Windows)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDES (VS Code, WebStorm, etj)
+.vscode/
+.idea/
+*.swp
+*.suo
