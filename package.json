@@ -1,0 +1,26 @@
+{
+  "name": "capstone",
+  "version": "1.0.0",
+  "description": "<<<<<<< HEAD # capstone-js ======= # capstone-js >>>>>>> 6d9b1c0bfe79a0f263f10bf708a6fbbcc077c51f",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "server": "json-server --watch db.json --port 3005"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yllza-1/capstone-js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yllza-1/capstone-js/issues"
+  },
+  "homepage": "https://github.com/yllza-1/capstone-js#readme",
+  "dependencies": {
+    "json-server": "^1.0.0-beta.15"
+  }
+}
